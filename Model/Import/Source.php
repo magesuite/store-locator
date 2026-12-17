@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 namespace MageSuite\StoreLocator\Model\Import;
@@ -8,8 +9,8 @@ class Source extends \Magento\ImportExport\Model\Import\Entity\AbstractEntity
     public const ENTITY_CODE = 'inventory_source';
     public const SOURCE_CODE_COLUMN = 'source_code';
 
-    protected $needColumnCheck = true;
-    protected $logInHistory = true;
+    protected $needColumnCheck = true; // phpcs:ignore
+    protected $logInHistory = true; // phpcs:ignore
     protected array $stockCache = [];
     protected int $linkPriority = 0;
 
@@ -42,7 +43,7 @@ class Source extends \Magento\ImportExport\Model\Import\Entity\AbstractEntity
         $this->initMessageTemplates();
     }
 
-    public function getEntityTypeCode()
+    public function getEntityTypeCode(): string
     {
         return static::ENTITY_CODE;
     }
@@ -76,7 +77,7 @@ class Source extends \Magento\ImportExport\Model\Import\Entity\AbstractEntity
         );
     }
 
-    public function validateRow(array $rowData, $rowNum): bool
+    public function validateRow(array $rowData, $rowNum): bool // phpcs:ignore
     {
         $sourceCode = $rowData['source_code'] ?? null;
         $name = $rowData['name'] ?? null;
@@ -127,11 +128,9 @@ class Source extends \Magento\ImportExport\Model\Import\Entity\AbstractEntity
 
     protected function saveAndReplaceEntity(): void
     {
-        $behavior = $this->getBehavior();
-        $rows = [];
         $this->linkPriority = 0;
 
-        while ($bunch = $this->_dataSourceModel->getNextBunch()) {
+        while ($bunch = $this->_dataSourceModel->getNextBunch()) { // phpcs:ignore
             $this->processBunch($bunch);
         }
     }
@@ -158,7 +157,7 @@ class Source extends \Magento\ImportExport\Model\Import\Entity\AbstractEntity
                 $columnValues[$columnKey] = $row[$columnKey] ?? null;
             }
 
-            if (isset($row['stock_name']) && $stockId = $this->getStockIdByName($row['stock_name'])) {
+            if (isset($row['stock_name']) && $stockId = $this->getStockIdByName($row['stock_name'])) { // phpcs:ignore
                 $sourceToStockLink[] = [
                     'stock_id' => $stockId,
                     'source_code' => $row['source_code'],

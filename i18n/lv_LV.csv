@@ -7,3 +7,5 @@
 "Unfortunately geolocation is not enabled on your device or browser.","Diemžēl jūsu ierīcē vai pārlūkprogrammā nav iespējota ģeogrāfiskās atrašanās vietas noteikšana.",module,MageSuite_StoreLocator
 "Unfortunately we do not have any stores in your area. Please zoom the map to see bigger area.","Diemžēl jūsu reģionā mums nav veikalu. Lūdzu, palieliniet karti, lai redzētu lielāku teritoriju.",module,MageSuite_StoreLocator
 "Unfortunately we were not able to find this location.","Diemžēl mums neizdevās atrast šo vietu.",module,MageSuite_StoreLocator
+"Unfortunately we could not load the stores.","Diemžēl mums neizdevās ielādēt veikalus.",module,MageSuite_StoreLocator
+"Try again","Mēģināt vēlreiz",module,MageSuite_StoreLocator

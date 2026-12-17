@@ -1,13 +1,12 @@
 <?php
 
+declare(strict_types=1);
+
 namespace MageSuite\StoreLocator\Plugin\InventoryApi\SourceRepository;
 
 class LoadStoreLocatorExtensionAttributesOnGetList
 {
-    /**
-     * @var \MageSuite\StoreLocator\Model\Source\InitStoreLocatorExtensionAttributes
-     */
-    protected $setExtensionAttributes;
+    protected \MageSuite\StoreLocator\Model\Source\InitStoreLocatorExtensionAttributes $setExtensionAttributes;
 
     /**
      * @param \MageSuite\StoreLocator\Model\Source\InitStoreLocatorExtensionAttributes $setExtensionAttributes

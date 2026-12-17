@@ -13,6 +13,7 @@
                 <block name="storelocator" template="MageSuite_StoreLocator::storelocator.phtml">
                     <arguments>
                         <argument name="view_model" xsi:type="object">MageSuite\GoogleApi\Model\ViewModel\ScriptTag</argument>
+                        <argument name="rest_endpoints" xsi:type="object">MageSuite\StoreLocator\Model\ViewModel\RestEndpoints</argument>
                     </arguments>
                     <block class="MageSuite\ThemeHelpers\Block\Icon" name="store-locator.sidebar-toggler-icon">
                         <arguments>

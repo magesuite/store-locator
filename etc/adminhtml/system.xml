@@ -8,18 +8,38 @@
             <label>Store Locator</label>
             <tab>magesuite</tab>
             <resource>MageSuite_StoreLocator::configuration</resource>
+            <group id="configuration" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Configuration</label>
+                <field id="country_id" translate="label comment" type="multiselect" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Narrow results to country</label>
+                    <source_model>Magento\Directory\Model\Config\Source\Country</source_model>
+                    <frontend_class>countries</frontend_class>
+                    <can_be_empty>1</can_be_empty>
+                    <comment>When selected, results from Google Maps API will be narrowed only to selected country to improve autocomplete/address search accuracy.</comment>
+                </field>
+                <field id="stock_id" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Store locations source</label>
+                    <source_model>MageSuite\StoreLocator\Model\Config\Source\Stock</source_model>
+                    <comment>Select stock that will be used as source for store locations.</comment>
+                </field>
+                <field id="availability_mode" translate="label" type="select" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Stores to show on map</label>
+                    <frontend_model>MageSuite\StoreLocator\Block\Adminhtml\Form\Field\AvailabilityMode</frontend_model>
+                    <source_model>MageSuite\StoreLocator\Model\Config\Source\AvailabilityMode</source_model>
+                </field>
+            </group>
             <group id="page" translate="label" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                 <label>Store locator page</label>
-                <field id="is_enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <field id="is_enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Is Enabled</label>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
                     <comment><![CDATA[If disabled customer will be redirected to the Base URL.]]></comment>
                 </field>
-                <field id="meta_title" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <field id="meta_title" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Meta title</label>
                     <comment><![CDATA[Field is used to set meta tile for store locator page.]]></comment>
                 </field>
-                <field id="meta_description" translate="label" type="textarea" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                <field id="meta_description" translate="label comment" type="textarea" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Meta description</label>
                     <comment><![CDATA[Field is used to set meta description for store locator page.]]></comment>
                 </field>

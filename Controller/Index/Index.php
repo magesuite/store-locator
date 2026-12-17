@@ -1,23 +1,16 @@
 <?php
 
+declare(strict_types=1);
+
 namespace MageSuite\StoreLocator\Controller\Index;
 
 class Index extends \Magento\Framework\App\Action\Action
 {
-    /**
-     * @var \Magento\Framework\View\Result\PageFactory
-     */
-    protected $pageFactory;
+    protected \Magento\Framework\View\Result\PageFactory $pageFactory;
 
-    /**
-     * @var \MageSuite\StoreLocator\Helper\Configuration
-     */
-    protected $configuration;
+    protected \MageSuite\StoreLocator\Helper\Configuration $configuration;
 
-    /**
-     * @var \Magento\Store\Model\StoreManager
-     */
-    protected $storeManager;
+    protected \Magento\Store\Model\StoreManager $storeManager;
 
     public function __construct(
         \Magento\Framework\App\Action\Context $context,
@@ -31,7 +24,7 @@ class Index extends \Magento\Framework\App\Action\Action
         $this->configuration = $configuration;
     }
 
-    public function execute()
+    public function execute(): \Magento\Framework\Controller\ResultInterface
     {
         $result = $this->pageFactory->create();
 

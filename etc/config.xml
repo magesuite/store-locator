@@ -5,6 +5,9 @@
             <page>
                 <is_enabled>1</is_enabled>
             </page>
+            <configuration>
+                <availability_mode>show_enabled_only</availability_mode>
+            </configuration>
         </store_locator>
     </default>
 </config>

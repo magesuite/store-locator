@@ -1,13 +1,12 @@
 <?php
 
+declare(strict_types=1);
+
 namespace MageSuite\StoreLocator\Model\Source;
 
 class InitStoreLocatorExtensionAttributes
 {
-    /**
-     * @var \Magento\Framework\Api\ExtensionAttributesFactory
-     */
-    protected $extensionAttributesFactory;
+    protected \Magento\Framework\Api\ExtensionAttributesFactory $extensionAttributesFactory;
 
     /**
      * @param \Magento\Framework\Api\ExtensionAttributesFactory $extensionAttributesFactory
