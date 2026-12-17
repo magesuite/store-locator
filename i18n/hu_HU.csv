@@ -7,3 +7,5 @@
 "Unfortunately geolocation is not enabled on your device or browser.","Sajnos a geolokáció nincs engedélyezve az Ön eszközén vagy böngészőjében.",module,MageSuite_StoreLocator
 "Unfortunately we do not have any stores in your area. Please zoom the map to see bigger area.","Sajnos nincs üzletünk az Ön területén. Kérjük, nagyítsa ki a térképet a nagyobb terület megtekintéséhez.",module,MageSuite_StoreLocator
 "Unfortunately we were not able to find this location.","Sajnos nem tudtuk megtalálni ezt a helyet.",module,MageSuite_StoreLocator
+"Unfortunately we could not load the stores.","Sajnos nem sikerült betölteni az üzleteket.",module,MageSuite_StoreLocator
+"Try again","Próbálja újra",module,MageSuite_StoreLocator

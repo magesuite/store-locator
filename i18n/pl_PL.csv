@@ -7,3 +7,5 @@
 "Unfortunately geolocation is not enabled on your device or browser.","Niestety, geolokalizacja nie jest włączona na Twoim urządzeniu ani w przeglądarce.",module,MageSuite_StoreLocator
 "Unfortunately we do not have any stores in your area. Please zoom the map to see bigger area.","Niestety nie mamy żadnych sklepów w Twojej okolicy. Proszę oddalić mapę, aby zobaczyć większy obszar.",module,MageSuite_StoreLocator
 "Unfortunately we were not able to find this location.","Niestety nie udało nam się znaleźć tej lokalizacji.",module,MageSuite_StoreLocator
+"Unfortunately we could not load the stores.","Niestety nie udało nam się wczytać sklepów.",module,MageSuite_StoreLocator
+"Try again","Spróbuj ponownie",module,MageSuite_StoreLocator

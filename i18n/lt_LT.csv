@@ -7,3 +7,5 @@
 "Unfortunately geolocation is not enabled on your device or browser.","Deja, jūsų prietaise arba naršyklėje geolokacija neįjungta.",module,MageSuite_StoreLocator
 "Unfortunately we do not have any stores in your area. Please zoom the map to see bigger area.","Deja, jūsų vietovėje neturime parduotuvių. Padidinkite žemėlapį, kad pamatytumėte didesnį plotą.",module,MageSuite_StoreLocator
 "Unfortunately we were not able to find this location.","Deja, šios vietos rasti nepavyko.",module,MageSuite_StoreLocator
+"Unfortunately we could not load the stores.","Deja, nepavyko įkelti parduotuvių.",module,MageSuite_StoreLocator
+"Try again","Bandyti dar kartą",module,MageSuite_StoreLocator

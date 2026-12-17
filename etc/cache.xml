@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Cache/etc/cache.xsd">
+    <type name="store_pickup_locations" translate="label,description" instance="MageSuite\StoreLocator\Model\Cache\Type\PickupLocations">
+        <label>Store Pickup Locations</label>
+        <description>Store locator pickup locations returned by the REST API</description>
+    </type>
+</config>

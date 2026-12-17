@@ -7,3 +7,5 @@
 "Unfortunately geolocation is not enabled on your device or browser.","Din păcate, geolocația nu este activată pe dispozitivul sau browser-ul dvs.",module,MageSuite_StoreLocator
 "Unfortunately we do not have any stores in your area. Please zoom the map to see bigger area.","Din păcate, nu avem magazine în zona dvs. Vă rugăm să faceți zoom pe hartă pentru a vedea o zonă mai mare.",module,MageSuite_StoreLocator
 "Unfortunately we were not able to find this location.","Din păcate, nu am putut găsi această locație.",module,MageSuite_StoreLocator
+"Unfortunately we could not load the stores.","Din păcate, nu am putut încărca magazinele.",module,MageSuite_StoreLocator
+"Try again","Încercați din nou",module,MageSuite_StoreLocator

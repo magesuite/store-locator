@@ -1,3 +1,4 @@
+"Configuration","Configuração",module,MageSuite_StoreLocator
 "Distance","Distância",module,MageSuite_StoreLocator
 "Find a store","Encontrar uma loja",module,MageSuite_StoreLocator
 "Find my location","Encontrar minha localização",module,MageSuite_StoreLocator
@@ -7,3 +8,5 @@
 "Unfortunately geolocation is not enabled on your device or browser.","Infelizmente, a geolocalização não está ativada no seu dispositivo ou navegador.",module,MageSuite_StoreLocator
 "Unfortunately we do not have any stores in your area. Please zoom the map to see bigger area.","Infelizmente, não temos nenhuma loja na sua área. Por favor, amplie o mapa para ver uma área maior.",module,MageSuite_StoreLocator
 "Unfortunately we were not able to find this location.","Infelizmente, não conseguimos encontrar esta localização.",module,MageSuite_StoreLocator
+"Unfortunately we could not load the stores.","Infelizmente, não foi possível carregar as lojas.",module,MageSuite_StoreLocator
+"Try again","Tentar novamente",module,MageSuite_StoreLocator

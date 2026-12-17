@@ -1,9 +1,33 @@
 <?xml version="1.0"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <preference for="MageSuite\StoreLocator\Api\PickupLocationsManagementInterface" type="MageSuite\StoreLocator\Model\PickupLocationsManagement"/>
+    <preference for="MageSuite\StoreLocator\Api\AddressLocationManagementInterface" type="MageSuite\StoreLocator\Model\AddressLocationManagement"/>
+    <preference for="MageSuite\StoreLocator\Api\AddressAutocompleteManagementInterface" type="MageSuite\StoreLocator\Model\AddressAutocompleteManagement"/>
+    <preference for="MageSuite\StoreLocator\Api\Data\PickupLocationInterface" type="MageSuite\StoreLocator\Model\Data\PickupLocation"/>
+    <preference for="MageSuite\StoreLocator\Api\Data\GeoLocationInterface" type="MageSuite\StoreLocator\Model\Data\GeoLocation"/>
+    <preference for="MageSuite\StoreLocator\Api\Data\PlaceInterface" type="MageSuite\StoreLocator\Model\Data\Place"/>
+
     <type name="Magento\InventoryApi\Api\SourceRepositoryInterface">
-        <plugin name="load_store_locator_extension_attributes_on_get_list" type="MageSuite\StoreLocator\Plugin\InventoryApi\SourceRepository\LoadStoreLocatorExtensionAttributesOnGetList"/>
-        <plugin name="load_store_locator_extension_attributes_on_get" type="MageSuite\StoreLocator\Plugin\InventoryApi\SourceRepository\LoadStoreLocatorExtensionAttributesOnGet"/>
-        <plugin name="save_store_locator_extension_attributes" type="MageSuite\StoreLocator\Plugin\InventoryApi\SourceRepository\SaveStoreLocatorExtensionAttributes"/>
+        <plugin name="load_store_locator_extension_attributes_on_get_list" type="MageSuite\StoreLocator\Plugin\InventoryApi\SourceRepository\LoadStoreLocatorExtensionAttributesOnGetList" sortOrder="10"/>
+        <plugin name="load_store_locator_extension_attributes_on_get" type="MageSuite\StoreLocator\Plugin\InventoryApi\SourceRepository\LoadStoreLocatorExtensionAttributesOnGet" sortOrder="20"/>
+        <plugin name="save_store_locator_extension_attributes" type="MageSuite\StoreLocator\Plugin\InventoryApi\SourceRepository\SaveStoreLocatorExtensionAttributes" sortOrder="30"/>
+        <plugin name="flush_pickup_locations_cache_on_source_save" type="MageSuite\StoreLocator\Plugin\Magento\InventoryApi\SourceRepository\FlushPickupLocationsCache" sortOrder="40"/>
+    </type>
+
+    <type name="Magento\InventoryApi\Api\StockSourceLinksSaveInterface">
+        <plugin name="flush_pickup_locations_cache_on_stock_source_link_save" type="MageSuite\StoreLocator\Plugin\Magento\InventoryApi\StockSourceLinksSave\FlushPickupLocationsCache" sortOrder="10"/>
+    </type>
+
+    <type name="Magento\InventoryApi\Api\StockSourceLinksDeleteInterface">
+        <plugin name="flush_pickup_locations_cache_on_stock_source_link_delete" type="MageSuite\StoreLocator\Plugin\Magento\InventoryApi\StockSourceLinksDelete\FlushPickupLocationsCache" sortOrder="10"/>
+    </type>
+
+    <type name="Magento\InventoryApi\Api\StockRepositoryInterface">
+        <plugin name="flush_pickup_locations_cache_on_stock_delete" type="MageSuite\StoreLocator\Plugin\Magento\InventoryApi\StockRepository\FlushPickupLocationsCacheOnDelete" sortOrder="10"/>
+    </type>
+
+    <type name="Magento\InventorySalesApi\Model\ReplaceSalesChannelsForStockInterface">
+        <plugin name="flush_pickup_locations_cache_on_stock_sales_channels_replace" type="MageSuite\StoreLocator\Plugin\Magento\InventorySalesApi\Model\ReplaceSalesChannelsForStock\FlushPickupLocationsCache" sortOrder="10"/>
     </type>
 
     <type name="Magento\InventoryInStorePickupApi\Model\Mapper">
@@ -18,6 +42,7 @@
     </type>
 
     <type name="MageSuite\StoreLocator\Model\Import\Source">
+        <plugin name="flush_pickup_locations_cache_after_source_import" type="MageSuite\StoreLocator\Plugin\MageSuite\StoreLocator\Model\Import\Source\FlushPickupLocationsCacheAfterImport" sortOrder="10"/>
         <arguments>
             <argument name="validColumnNames" xsi:type="array">
                 <item name="source_code" xsi:type="string">source_code</item>
